@@ -7,7 +7,7 @@ import re
 
 load_dotenv()
 
-MOONSHOT_API_KEY = sk-ExPmsGeFMJxUnXGrM0sXrSAV5vXnykgDZwiqqNtX4GaqPV2y
+MOONSHOT_API_KEY = "sk-ExPmsGeFMJxUnXGrM0sXrSAV5vXnykgDZwiqqNtX4GaqPV2y"
 
 if not MOONSHOT_API_KEY:
     # 在 Streamlit 中更友好地报错，由上层捕获
